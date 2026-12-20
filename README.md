@@ -9,6 +9,9 @@ An original open-world prototype built with **Godot 4** and **C++ GDExtension**.
 - A simple Godot 3D test scene
 - Configurable prototype world scale
 
+## Low Edition
+A lightweight configuration guide and runtime settings script are available in [versions/low](versions/low/README.md). The profile targets low-end PCs and experimental Raspberry Pi 5 testing using Godot 4's Compatibility renderer. It is a performance-oriented prototype profile, not a finished port.
+
 This is a new standalone prototype. It does not modify, include, or redistribute GTA IV files, Rockstar assets, or proprietary game code. It is not a GTA IV conversion or a finished 210 km² world.
 
 ## Requirements
